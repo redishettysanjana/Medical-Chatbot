@@ -27,10 +27,3 @@ class LLMInitializer:
                     )
                 return response.text
         return GeminiLLM(self.client)
-
-    def initialize_embeddings(self):
-        from langchain_huggingface import HuggingFaceEmbeddings
-
-        return HuggingFaceEmbeddings(
-            model_name="sentence-transformers/all-mpnet-base-v2"
-        )
