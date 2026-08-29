@@ -1,30 +1,98 @@
-# Medical Chatbot
+# 🩺 Medical Chatbot
 
-An AI-powered medical chatbot built using Django and LangChain that provides users with general medical information through a simple web interface.
+A web-based AI Medical Chatbot that allows users to interact with an AI assistant and get responses to general medical and health-related questions.
 
-## Features
+The application is built using Django and integrates the Google Gemini API to generate conversational responses. It also includes user registration, login, logout, and an admin interface for managing users.
 
-- AI-powered medical question answering
-- User registration and login
-- Create and manage chats
-- Chat history
-- Simple and responsive interface
-- Django-based backend
-- LangChain integration for AI responses
+## 🌐 Live Demo
 
-## Technologies Used
+**Live Website:**  
+https://medical-chatbot-zwl7.onrender.com
 
-- Python
-- Django
-- LangChain
+---
+
+## 📌 Project Overview
+
+The Medical Chatbot is designed to provide users with quick and accessible information related to common medical and health questions.
+
+Users can create an account, log in to the application, and interact with the chatbot by entering their questions. The chatbot processes the question using the Gemini API and generates a natural-language response.
+
+The project also includes an administrator module for managing registered users.
+
+---
+
+## ✨ Features
+
+- 👤 User Registration
+- 🔐 User Login and Logout
+- 💬 AI-powered medical chatbot
+- 🤖 Google Gemini API integration
+- 🧑‍💼 Admin login
+- 👥 User management through the admin module
+- 🚫 Activate, block, and unblock users
+- 🗑️ Delete registered users
+- 🌐 Deployed as a live web application
+- 📱 Simple and user-friendly interface
+
+---
+
+## 🛠️ Technologies Used
+
+### Frontend
 - HTML
 - CSS
 - JavaScript
+
+### Backend
+- Python
+- Django
+
+### AI
+- Google Gemini API
+- Google GenAI SDK
+
+### Database
 - SQLite
 
-## How to Run
+### Deployment
+- Render
 
-1. Clone the repository
+### Other Tools
+- Git
+- GitHub
+- VS Code
+- Python-dotenv
 
-```bash
-git clone https://github.com/redishettysanjana/Medical-Chatbot.git
+---
+
+## 🏗️ Project Structure
+
+```text
+medicalchatbot/
+│
+├── manage.py
+├── requirements.txt
+│
+├── medicalchatbot/
+│   ├── settings.py
+│   ├── urls.py
+│   ├── asgi.py
+│   └── wsgi.py
+│
+├── users/
+│   ├── views.py
+│   ├── models.py
+│   ├── urls.py
+│   └── utility/
+│       └── llm_setup.py
+│
+├── templates/
+│   ├── login/
+│   ├── signup/
+│   ├── chatbot/
+│   └── admins/
+│
+├── static/
+│
+├── .env
+└── README.md
