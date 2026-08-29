@@ -96,3 +96,35 @@ medicalchatbot/
 │
 ├── .env
 └── README.md
+
+
+## 💻 **Installation and Setup**
+
+```bash
+git clone https://github.com/redishettysanjana/medicalchatbot.git
+cd medicalchatbot
+python -m venv venv
+venv\Scripts\activate
+pip install -r requirements.txt
+python manage.py migrate
+python manage.py runserver
+
+## 📸 **Screenshots**
+
+### Homepage
+![Homepage](screenshots/Homepage.png)
+
+### Signup Page
+![Signup Page](screenshots/Signup_Page.png)
+
+### Login Page
+![Login Page](screenshots/Login_Page.png)
+
+### Chatbot
+![Chatbot](screenshots/Chatbot.png)
+
+### Admin Login
+![Admin Login](screenshots/Admin_Login.png)
+
+### Admin Dashboard
+![Admin Dashboard](screenshots/Admin_Dashboard.png)
