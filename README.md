@@ -90,11 +90,11 @@ python manage.py runserver
 ### Login Page
 ![Login Page](screenshots/Login_Page.png)
 
-### Chatbot
-![Chatbot](screenshots/Chatbot.png)
-
 ### Admin Login
 ![Admin Login](screenshots/Admin_Login.png)
 
 ### Admin Dashboard
 ![Admin Dashboard](screenshots/Admin_Dashboard.png)
+
+### Chatbot
+![Chatbot](screenshots/Chatbot.png)
