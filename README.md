@@ -65,38 +65,6 @@ The project also includes an administrator module for managing registered users.
 
 ---
 
-## 🏗️ Project Structure
-
-```text
-medicalchatbot/
-│
-├── manage.py
-├── requirements.txt
-│
-├── medicalchatbot/
-│   ├── settings.py
-│   ├── urls.py
-│   ├── asgi.py
-│   └── wsgi.py
-│
-├── users/
-│   ├── views.py
-│   ├── models.py
-│   ├── urls.py
-│   └── utility/
-│       └── llm_setup.py
-│
-├── templates/
-│   ├── login/
-│   ├── signup/
-│   ├── chatbot/
-│   └── admins/
-│
-├── static/
-│
-├── .env
-└── README.md
-
 
 ## 💻 **Installation and Setup**
 
@@ -108,6 +76,9 @@ venv\Scripts\activate
 pip install -r requirements.txt
 python manage.py migrate
 python manage.py runserver
+
+---
+
 
 ## 📸 **Screenshots**
 
