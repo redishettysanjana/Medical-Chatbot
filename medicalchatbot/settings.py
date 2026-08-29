@@ -25,8 +25,7 @@ SECRET_KEY = 'django-insecure-dv)gq+b6i0$iidj#_aedk77i)izr0vskd@8o=umssmgw#!air+
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
-
+ALLOWED_HOSTS = ['medical-chatbot-zwl7.onrender.com']
 
 # Application definition
 
